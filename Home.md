@@ -2,7 +2,8 @@ Welcome to the audio2chapter wiki!
 
 
 install ffmpeg  - https://ffmpeg.zeranoe.com/builds/
-ffprobe the.mp3
+
+>ffprobe the.mp3
 ```
  Duration: 03:01:10.80, start: 0.050111, bitrate: 35 kb/s
     Chapter #0:0: start 0.000000, end 213.531000
